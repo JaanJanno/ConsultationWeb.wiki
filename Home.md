@@ -1,3 +1,3 @@
 Welcome to the ConsultationWeb wiki!
 
-[Functional requirements](requirements)
+[Functional requirements](Functional-requirements)
