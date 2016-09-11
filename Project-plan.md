@@ -1,6 +1,15 @@
 ## Roles
 Jaan Janno
+* Communication with customer
+* Main role in maintaining documentation.
+* Web back-end development
+* Front-end development
+
 Tõnis Kasekamp
+* Main role in web back-end development
+* Front-end development
+* Testing
+* Documentation maintenance
 
 ## Communication means
 
