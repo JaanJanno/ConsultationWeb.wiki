@@ -11,6 +11,9 @@ Tõnis Kasekamp
 * Testing
 * Documentation maintenance
 
+Salman
+* Work
+
 ## Communication means
 
 Most of the communication will happen over e-mail.
