@@ -16,24 +16,18 @@ Web application that will provide a platform for consultation management.
 
 4. Consultant sees all consultation requests in a list.
 4. Consultant can accept a consultation request.
-
 4. Consultant sees all his/hers accepted consultation requests without appointment.
 4. Consultant can set a time for consultation.
-
 4. Consultant sees a list of all his pending appointments.
 4. Consultant can edit the time of an appointment.
-
 4. Consultant sees a list of past appointments without a submitted report.
 6. Consultant can fill a report after consultation.
-
 7. Consultant can see statistics about his past consultations.
-
 7. Consultant can see a list of materials.
 
 8. Admin can see general statistics about consultations.
 8. Admin can filter statistics by time.
 8. Admin can export statistics in csv format.
-
 9. Admin can manage consultant accounts.
 10. Admin can edit the list of materials.
 
