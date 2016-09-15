@@ -3,3 +3,5 @@
 [Functional requirements and vision](Functional-requirements-and-vision)
 
 [Non-functional requirements](Non-functional-requirements)
+
+[Use cases](https://github.com/JaanJanno/ConsultationWeb/wiki/Use-cases)
