@@ -1,10 +1,12 @@
 # Project vision
 ## What is the goal of the application?
-Help the consultants of [AVOK](http://www.maailmakeeled.ut.ee/et/avok) to manage consultation requests. Provide statistics about consultations for AVOK.
-
+Help the consultants of [AVOK](http://www.maailmakeeled.ut.ee/et/avok) to manage consultation requests. Collect data to provide statistics about consultations for AVOK.
 ## Who is going to use it?
 AVOK consultants and admins. Students requiring consultations.
-
+Admin is the person with highest privileges in the system, who can see the statistics.
+Consultants are the users who received requests from students and set an appointment with them. They provide advises about the student's issue.
+## What problem it will solve or what opportunity is it meant to exploit?
+Currently, the procedure starts with an online request from student, but the rest of procedure is done manually. Such system is hard to manage in setting appointments, or managing the consultants. Also, the client needs a system to collect the data about consultations and provide statistical report to the employers.
 ## What type of system will this project be?
 Web application that will provide a platform for consultation management.
 
