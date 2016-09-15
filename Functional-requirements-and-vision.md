@@ -9,3 +9,22 @@ AVOK consultants and admins. Students requiring consultations.
 Web application that will provide a platform for consultation management.
 
 # Requirements
+
+1. Students can make a consultation request via form.
+2. Student can fill a feedback form received by e-mail after consultation.
+3. System sends a reminder e-mail to student about time of consultation.
+
+4. Consultant sees all consultation requests in a list.
+4. Consultant can accept a consultation request.
+4. Consultant sees all his/hers accepted consultation requests without appointment.
+
+4. Consultant can set a time for consultation.
+4. Consultant can edit the time of consultation.
+4. Consultant sees a list of all his pending appointments.
+
+4. Consultant sees a list of past appointments without a submitted report.
+
+
+6. Consultant can fill a report after consultation.
+
+7. 
