@@ -19,7 +19,7 @@ The consultant has logged in.
 The consultant is on the "all incoming consultation requests page".
 The is at least one consultation request in the consultation request list.
 
-#Alternative scenario
+###Alternative scenario
 In case that there is no file attached to the request, or some fields are empty the submission is not possible.
 
 ## Scenario
