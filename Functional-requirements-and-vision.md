@@ -13,7 +13,6 @@ Web application that will provide a platform for consultation management.
 1. Students can make a consultation request via form.
 1. Student can fill a feedback form received by e-mail after consultation.
 1. System sends a reminder e-mail to student about time of consultation.
-
 1. Consultant sees all consultation requests in a list.
 1. Consultant can accept a consultation request.
 1. Consultant sees all his/hers accepted consultation requests without appointment.
@@ -24,7 +23,6 @@ Web application that will provide a platform for consultation management.
 1. Consultant can fill a report after consultation.
 1. Consultant can see statistics about his past consultations.
 1. Consultant can see a list of materials.
-
 1. Admin can see general statistics about consultations.
 1. Admin can filter statistics by time.
 1. Admin can export statistics in csv format.
