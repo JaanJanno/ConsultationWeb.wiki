@@ -9,3 +9,16 @@ The student fills out all the fields in the consultation request form.
 ## Main success scenario
 The student is displayed the message: "Request received".
 The system adds the request to the list of all incoming consultation requests.
+
+# Consultant can accept a consultation request.
+
+## Preconditions
+The consultant has logged in.
+The consultant is on the "all incoming consultation requests page".
+The is at least one consultation request in the consultation request list.
+
+## Scenario
+The consultant clicks on an consultation request. The request will expand to show all the details of the request. Visible will be the Download File and Accept buttons. The consultant clicks on the Accept button.
+
+## Main success scenario
+The consultation request is moved to the consultant's to-do list. The request is no longer visible in the "all incoming consultation requests page".
