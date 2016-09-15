@@ -12,7 +12,8 @@ Tõnis Kasekamp
 * Documentation maintenance
 
 Salman
-* Work
+* Front-end development
+* Documentation maintenance
 
 ## Communication means
 
