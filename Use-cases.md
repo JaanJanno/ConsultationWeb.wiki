@@ -10,6 +10,8 @@ The student fills out all the fields in the consultation request form.
 The student is displayed the message: "Request received".
 The system adds the request to the list of all incoming consultation requests.
 
+![Submit request](https://cloud.githubusercontent.com/assets/5450973/18546452/b4cec076-7b46-11e6-942a-e1294c5e2a36.jpg)
+
 # Consultant can accept a consultation request.
 
 ## Preconditions
