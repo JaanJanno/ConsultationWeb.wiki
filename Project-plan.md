@@ -17,8 +17,8 @@ Salman
 
 ## Communication means
 
-Most of the communication will happen over e-mail.
-For discussing larger questions we will arrange meetings.
+Most of the communication with the client will happen over e-mail. For discussing larger questions we will arrange meetings.
+Communication within the team is done via a Facebook group and chat.
 
 ## Work process
 ### How and using what materials the customer is going to understand what you are going to build?
