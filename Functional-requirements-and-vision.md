@@ -31,6 +31,9 @@ Web application that will provide a platform for consultation management.
 7. Consultant can see a list of materials.
 
 8. Admin can see general statistics about consultations.
+8. Admin can filter statistics by time.
+8. Admin can export statistics in csv format.
+
 9. Admin can manage consultant accounts.
 10. Admin can edit the list of materials.
 
