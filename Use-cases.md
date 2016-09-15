@@ -22,3 +22,5 @@ The consultant clicks on an consultation request. The request will expand to sho
 
 ## Main success scenario
 The consultation request is moved to the consultant's to-do list. The request is no longer visible in the "all incoming consultation requests page".
+
+![Accept](https://cloud.githubusercontent.com/assets/5450973/18546393/66ca27b2-7b46-11e6-9a8e-19884235cfb2.jpg)
