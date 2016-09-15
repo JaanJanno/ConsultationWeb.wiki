@@ -10,26 +10,26 @@ Web application that will provide a platform for consultation management.
 
 # Requirements
 
-1. Students can make a consultation request via form.
-1. Student can up-load his work along with the request.
-1. Student can fill a feedback form received by e-mail after consultation.
-1. System sends a reminder e-mail to student about time of consultation.
-1. Consultant sees all consultation requests in a list.
-1. Consultant can download the file added with the request.
-1. Consultant can accept a consultation request.
-1. Consultant sees all his/hers accepted consultation requests without appointment.
-1. Consultant can set a time for consultation.
-1. Consultant can reject a previously accepted consultation.
-1. Consultant sees a list of all his pending appointments.
-1. Consultant can edit the time of an appointment.
-1. Consultant sees a list of past appointments without a submitted report.
-1. Consultant can fill a report after consultation.
-1. Consultant can see statistics about his past consultations.
-1. Consultant can see a list of materials.
-1. Consultant can submit a re-consultation request for a student.
-1. Consultant can submit and auto-accept re-consultation for a student.
-1. Admin can see general statistics about consultations.
-1. Admin can filter statistics by time.
-1. Admin can export statistics in csv format.
-1. Admin can manage consultant accounts.
-1. Admin can edit the list of materials.
+1. Students shall be able to make a consultation request via form.
+1. Student shall be able to upload his work along with the request.
+1. Student shall be able to  fill a feedback form received by e-mail after consultation.
+1. System shall be able to sends a reminder e-mail to student about time of consultation.
+1. Consultant shall be able to see all consultation requests in a list.
+1. Consultant shall be able to download the file added with the request.
+1. Consultant shall be able to accept a consultation request.
+1. Consultant shall be able to see all his/hers accepted consultation requests without appointment.
+1. Consultant shall be able to set a time for consultation.
+1. Consultant shall be able to reject a previously accepted consultation.
+1. Consultant shall be able to see a list of all his pending appointments.
+1. Consultant shall be able to edit the time of an appointment.
+1. Consultant shall be able to see a list of past appointments without a submitted report.
+1. Consultant shall be able to fill a report after consultation.
+1. Consultant shall be able to see statistics about his past consultations.
+1. Consultant shall be able to see a list of materials.
+1. Consultant shall be able to submit a re-consultation request for a student.
+1. Consultant shall be able to submit and auto-accept re-consultation for a student.
+1. Admin shall be able to see general statistics about consultations.
+1. Admin shall be able to filter statistics by time.
+1. Admin shall be able to export statistics in csv format.
+1. Admin shall be able to manage consultant accounts.
+1. Admin shall be able to edit the list of materials.
