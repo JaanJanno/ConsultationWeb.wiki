@@ -48,5 +48,5 @@ We will discuss the progress continuously over e-mail and during meetings when n
 When the customer is satisfied with the result.
 
 ## Scope
-[Task list](Task-list)
+[Task list](https://docs.google.com/spreadsheets/d/1__R6tYXjaZp-JvcbWgL8XOv6zUHknbernxjkfRhGXA8/edit#gid=0)
 
