@@ -4,6 +4,8 @@
 
 We assembled some sketches about what the views in the application should contain and which actions would be possible in them. 2 of the sketches were redrawn in a nicer manner and added to the use cases page in the project wiki page.
 
+**26th of September** - ~10 minutes. A quick non planned conversation with the customer about our progress.
+
 ## E-mail exchanges 
 
 _Note that a number of e-mails that discuss the same thing are summed to one entry to avoid clutter._
