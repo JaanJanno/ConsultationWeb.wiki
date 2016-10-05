@@ -9,3 +9,6 @@
 [Use cases](https://github.com/JaanJanno/ConsultationWeb/wiki/Use-cases)
 
 [Customer communication log](Customer-communication-log)
+
+[Backend API definition](http://docs.consultationweb.apiary.io/#)
+
