@@ -1,6 +1,7 @@
 ## Technology
-* Web server is written in Java/Spring framework.
-* Server is hosted on Heroku for development phase. If the University of Tartu provides means of hosting, it will be hosted on their server.
+* Backend web server is written in Java/Spring framework.
+* Frontend server is written in Angular JS.
+* Servers are hosted on Heroku for development phase. If the University of Tartu provides means of hosting, they will be hosted on their server.
 * Database is PostgreSQL.
 * CVS: GitHub
 * HTML5 standard is used
