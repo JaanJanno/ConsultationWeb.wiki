@@ -1,4 +1,4 @@
-**AVOK** - "Akadeemilise väljendusoskuse keskus" or "Centre of academic expression" in rough translation. Department in the University of Tartu which aims to help students with their academic expression in writing and speech.
+**AVOK** - "Akadeemilise väljendusoskuse keskus" or "Centre for Academic Writing and Communication" in translation. Department in the University of Tartu which aims to help students with their academic expression in writing and speech.
 
 **Student** - A student of the University of Tartu.
 
