@@ -8,8 +8,8 @@
 ## Measurable non-functional requirements
 1. The language of the application shall be  in English primarily.
 2. The server shall be able to handle ~30 consultation processes per month.
-3. The front-end shall support mobile devices.
-4. Latest versions of Chrome, Firefox and Internet Explorer shall be supported.
+3. The front-end shall support Android version 4+ mobile devices.
+4. Version 53+ of Chrome, version 49+ of Firefox and version 11+ of Internet Explorer shall be supported.
 5. The code quality shall allow other programmers to maintain the code later.
 6. Code shall be written in a modular fashion to simplify unit testing.
 7. The web engine shall stay active for 30 minutes after last activity. (Heroku environment)
