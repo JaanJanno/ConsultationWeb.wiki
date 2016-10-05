@@ -15,4 +15,3 @@
 7. The web engine shall stay active for 30 minutes after last activity. (Heroku environment)
 8. The web engine shall be active for 1000 hours per month. (Heroku environment)
 9. The code must be open source and accessible in a public repository.
-10. The HTML must be valid XML (because Thymeleaf requires it).
