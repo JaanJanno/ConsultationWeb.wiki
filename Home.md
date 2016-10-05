@@ -7,3 +7,5 @@
 [Non-functional requirements](Non-functional-requirements)
 
 [Use cases](https://github.com/JaanJanno/ConsultationWeb/wiki/Use-cases)
+
+[Customer communication log](Customer-communication-log)
