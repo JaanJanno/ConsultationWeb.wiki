@@ -3,6 +3,7 @@
 Help the consultants of [AVOK](http://www.maailmakeeled.ut.ee/et/avok) to manage consultation requests. Collect data to provide statistics about consultations for AVOK.
 ## What is AVOK?
 AVOK, wich stands for "centre of academic expression" in rough translation, is a department in the University of Tartu which aims to help students with their academic expression in writing and speech. They help students by conducting consultations for students, who need help in various forms of writing and speech in their academic works.
+
 ## Who is going to use it?
 AVOK consultants and admins. Students requiring consultations.
 Admin is the person with highest privileges in the system, who can see the statistics and has all the rights of a consultant.
