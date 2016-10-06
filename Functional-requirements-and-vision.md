@@ -38,3 +38,4 @@ Web application that will provide a platform for consultation management.
 1. Admin shall be able to export statistics in csv format.
 1. Admin shall be able to manage consultant accounts.
 1. Admin shall be able to edit the list of materials.
+1. System shall authenticate users based on their roles.
