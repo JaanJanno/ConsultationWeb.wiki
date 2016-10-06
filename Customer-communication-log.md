@@ -15,3 +15,5 @@ _Note that a number of e-mails that discuss the same thing are summed to one ent
 **~5th of September** - Discussion about the projects requirements, we arranged a meeting that would take place on 8th of September to do the initial "interview" about the project.
 
 **~15th of September** - The customer provided us with clarifications about the requirements. Mainly the specifics about post-consultation data collection were clarified.
+
+**~6th of October** - Sent mockups about post-consultation forms to the customer to ask for feedback about their appropriateness.
