@@ -12,3 +12,5 @@
 
 [Backend API definition](http://docs.consultationweb.apiary.io/#)
 
+[Release notes - iteration 2](Release-notes-Iteration-2)
+
