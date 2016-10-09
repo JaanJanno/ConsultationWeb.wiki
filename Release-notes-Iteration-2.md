@@ -52,4 +52,4 @@ Set up continuous integration by using Travis CI.
 
 Set up production server on avok.herokuapp.com
 
-Set up development server on consultationweb-dev.herokuapp.com
+Set up development server with automatic deployment on consultationweb-dev.herokuapp.com
