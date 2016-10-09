@@ -50,6 +50,6 @@ Added REST API call for including a file along with the consultation request.
 
 Set up continuous integration by using Travis CI.
 
-Set up production server on avok.herokuapp.com
+Set up production server on [avok.herokuapp.com](avok.herokuapp.com)
 
-Set up development server with automatic deployment on consultationweb-dev.herokuapp.com
+Set up development server with automatic deployment on [consultationweb-dev.herokuapp.com](consultationweb-dev.herokuapp.com)
