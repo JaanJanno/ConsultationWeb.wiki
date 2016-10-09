@@ -36,6 +36,8 @@ Added role based authentication to main view, consultation request details view 
 
 Authentication still needs hashing implemented for passwords in the database.
 
+Credentials for testing can be found behind the following link [https://github.com/JaanJanno/ConsultationWeb/wiki/Test-credentials](https://github.com/JaanJanno/ConsultationWeb/wiki/Test-credentials)
+
 ### REST API - remnant from intending to use Angular in the beginning.
 
 Added REST API call for submitting requests.
