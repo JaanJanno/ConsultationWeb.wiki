@@ -78,12 +78,39 @@ Web application that will provide a platform for consultation management.
  1. A sketch regarding the contents of this form can be font behind the following link. [https://cloud.githubusercontent.com/assets/5450973/19147586/76c05656-8bc1-11e6-9c2f-e1d7c2f89e9a.jpg](https://cloud.githubusercontent.com/assets/5450973/19147586/76c05656-8bc1-11e6-9c2f-e1d7c2f89e9a.jpg)
 
 1. Consultant shall be able to see statistics about his past consultations.
+ 1. The system will provide statistics that take into account all the consultations that have taken place.
+ 1. The statistics can be over a period of time specified by the user (monthly, yearly).
+ 1. **The exact needs still need to be specified by the customer.**
+
 1. Consultant shall be able to see a list of materials.
+ 1. A list view is provided, that contains materials relevant for providing consultations.
+ 1. The materials don't exist on the server, but are link towards materials that exist elsewhere.
+
 1. Consultant shall be able to submit a re-consultation request for a student.
+ 1. Re-consultation can be marked when the consultant provides a post-consultation feedback to the system.
+ 1. The principle of this is illustrated on the bottom of the following sketch depicting the post-consultation form: [https://cloud.githubusercontent.com/assets/5450973/19147586/76c05656-8bc1-11e6-9c2f-e1d7c2f89e9a.jpg](https://cloud.githubusercontent.com/assets/5450973/19147586/76c05656-8bc1-11e6-9c2f-e1d7c2f89e9a.jpg)
+
 1. Consultant shall be able to submit and auto-accept re-consultation for a student.
+ 1. If the consultant sets himself as the consultant for a re-consultation in the form, it is automatically accepted and added to his list of consultation requests.
+ 1. The principle of this is illustrated on the bottom of the following sketch depicting the post-consultation form: [https://cloud.githubusercontent.com/assets/5450973/19147586/76c05656-8bc1-11e6-9c2f-e1d7c2f89e9a.jpg](https://cloud.githubusercontent.com/assets/5450973/19147586/76c05656-8bc1-11e6-9c2f-e1d7c2f89e9a.jpg)
+
 1. Admin shall be able to see general statistics about consultations.
+ 1. The system will provide statistics that take into account all the consultations that have taken place.
+ 1. The statistics can be over a period of time specified by the user (monthly, yearly).
+ 1. **The exact needs still need to be specified by the customer.**
+
 1. Admin shall be able to filter statistics by time.
+ 1. The general statistics can be over a period of time specified by the user (monthly, yearly).
+
 1. Admin shall be able to export statistics in csv format.
+ 1. In the statistics view, there exists a button for exporting the data in csv format to download.
+
 1. Admin shall be able to manage consultant accounts.
+ 1. The admin can add and deactivate accounts of consultants.
+
 1. Admin shall be able to edit the list of materials.
+ 1. The admin has a list view, that supports adding entries to the materials list view.
+ 1. As the materials list is a collection of links, the admin can change the links.
+
 1. System shall authenticate users based on their roles.
+ 1. The systems supports 3 kinds of users. **Unauthenticated users** can submit consultation requests (students), **consultants **can do the consultation process for requests they have accepted and **admins** have access to the overall statistics of the consultation process in addition.
