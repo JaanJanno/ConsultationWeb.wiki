@@ -16,4 +16,6 @@ _Note that a number of e-mails that discuss the same thing are summed to one ent
 
 **~15th of September** - The customer provided us with clarifications about the requirements. Mainly the specifics about post-consultation data collection were clarified.
 
-**~6th of October** - Sent mockups about post-consultation forms to the customer to ask for feedback about their appropriateness.
+**~6-7th of October** - Sent mock-ups about post-consultation forms to the customer to ask for feedback about their appropriateness. Received feedback on 7th of October from customer about mock-ups sent on 6th of October - The customer specified that “what did you cover” field in the forms should be fill in blank fields. Else looked correct.
+
+**~11th of October** - Setting up a new appointment to discuss the progress in detail. Did not yet reach an agreement on a time that fits both parties.
