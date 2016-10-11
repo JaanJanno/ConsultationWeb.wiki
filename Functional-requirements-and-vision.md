@@ -31,8 +31,21 @@ Web application that will provide a platform for consultation management.
  1. A sketch, which shows example contents for the form, can be found on the following link: [https://cloud.githubusercontent.com/assets/5450973/19147574/6853042e-8bc1-11e6-881a-5c67fccd8837.jpg](https://cloud.githubusercontent.com/assets/5450973/19147574/6853042e-8bc1-11e6-881a-5c67fccd8837.jpg)
 
 1. System shall be able to sends a reminder e-mail to student about time of consultation.
+ 1. The email, which the student provided when making the consultation request originally is stored in the server. When this part of the process is reached, the system will use the stored email to send a message to the student to fill out a feedback form.
+ 1. The email contains a link towards the web application, which serves the form to the student.
+ 1. After the student fills the form and presses Accept, the server stores the result of the feedback for processing later.
+
 1. Consultant shall be able to see all consultation requests in a list.
+ 1. The consultant sees a list that contains all the consultation requests the students have submitted, which have not yet been accepted by another consultant.
+ 1. The list provides basic information about each of the requests in the list view.
+ 1. The list allows the user to press on a specific entry for more exact details regarding the request.
+ 1. The view provides a button for retrieving files attached to the requests.
+ 1. The following sketch describes the information the view must contain with an example. [https://cloud.githubusercontent.com/assets/5450973/18546393/66ca27b2-7b46-11e6-9a8e-19884235cfb2.jpg](https://cloud.githubusercontent.com/assets/5450973/18546393/66ca27b2-7b46-11e6-9a8e-19884235cfb2.jpg)
+
 1. Consultant shall be able to download the file added with the request.
+ 1. The yet unaccepted consultation requests list view provides a button for retrieving files attached to the requests.
+ 1. The following sketch describes the information the view must contain with an example. [https://cloud.githubusercontent.com/assets/5450973/18546393/66ca27b2-7b46-11e6-9a8e-19884235cfb2.jpg](https://cloud.githubusercontent.com/assets/5450973/18546393/66ca27b2-7b46-11e6-9a8e-19884235cfb2.jpg)
+
 1. Consultant shall be able to accept a consultation request.
 1. Consultant shall be able to see all his/hers accepted consultation requests without appointment.
 1. Consultant shall be able to set a time for consultation.
