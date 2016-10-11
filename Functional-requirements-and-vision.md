@@ -16,9 +16,20 @@ Web application that will provide a platform for consultation management.
 # Requirements
 
 1. Students shall be able to make a consultation request via form.
- 1. The form presents to the user some necessary data fields about what they need consultation about. The information contains the name, email, department, level, type of work for which consultation is needed, additional comments and a file upload. A sketch describing the form can be found on the following link: [https://cloud.githubusercontent.com/assets/5450973/18546480/dcd86ffe-7b46-11e6-9463-b6d4dad33bf5.jpg](https://cloud.githubusercontent.com/assets/5450973/18546480/dcd86ffe-7b46-11e6-9463-b6d4dad33bf5.jpg)
+ 1. The form presents to the user some necessary data fields about what they need consultation about. 
+ 1. The information contains the name, email, department, level, type of work for which consultation is needed, additional comments and a file upload. 
+ 1. A sketch describing the form can be found on the following link: [https://cloud.githubusercontent.com/assets/5450973/18546480/dcd86ffe-7b46-11e6-9463-b6d4dad33bf5.jpg](https://cloud.githubusercontent.com/assets/5450973/18546480/dcd86ffe-7b46-11e6-9463-b6d4dad33bf5.jpg)
+
 1. Student shall be able to upload his work along with the request.
-1. Student shall be able to  fill a feedback form received by e-mail after consultation.
+ 1. The form for submitting a consultation request contains a button, which prompts the user to pick a file, which is relevant to the consultation (a thesis sketch for example, which the student need help with).
+ 1. A sketch, which shows the file upload button as well, describing the form can be found on the following link: [https://cloud.githubusercontent.com/assets/5450973/18546480/dcd86ffe-7b46-11e6-9463-b6d4dad33bf5.jpg](https://cloud.githubusercontent.com/assets/5450973/18546480/dcd86ffe-7b46-11e6-9463-b6d4dad33bf5.jpg)
+
+1. Student shall be able to  fill a feedback form after consultation.
+ 1. The feedback for is delivered to the student by email. The email provides a link towards the web application, which the student can fill.
+ 1. The student feedback form covers questions about: whether the student has had peer consultation before, whether it was useful, if needed support was provided, if the student will come again and whether the student has suggestions or comments.
+ 1. After filling the form, the student can push a Submit button, which concludes the process.
+ 1. A sketch, which shows example contents for the form, can be found on the following link: [https://cloud.githubusercontent.com/assets/5450973/19147574/6853042e-8bc1-11e6-881a-5c67fccd8837.jpg](https://cloud.githubusercontent.com/assets/5450973/19147574/6853042e-8bc1-11e6-881a-5c67fccd8837.jpg)
+
 1. System shall be able to sends a reminder e-mail to student about time of consultation.
 1. Consultant shall be able to see all consultation requests in a list.
 1. Consultant shall be able to download the file added with the request.
