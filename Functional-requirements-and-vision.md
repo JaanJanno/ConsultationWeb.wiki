@@ -40,20 +40,43 @@ Web application that will provide a platform for consultation management.
  1. The list provides basic information about each of the requests in the list view.
  1. The list allows the user to press on a specific entry for more exact details regarding the request.
  1. The view provides a button for retrieving files attached to the requests.
- 1. The following sketch describes the information the view must contain with an example. [https://cloud.githubusercontent.com/assets/5450973/18546393/66ca27b2-7b46-11e6-9a8e-19884235cfb2.jpg](https://cloud.githubusercontent.com/assets/5450973/18546393/66ca27b2-7b46-11e6-9a8e-19884235cfb2.jpg)
+ 1. The view provides a button for accepting the requests.
+ 1. The following sketch describes the information the view must contain and the available buttons with an example. [https://cloud.githubusercontent.com/assets/5450973/18546393/66ca27b2-7b46-11e6-9a8e-19884235cfb2.jpg](https://cloud.githubusercontent.com/assets/5450973/18546393/66ca27b2-7b46-11e6-9a8e-19884235cfb2.jpg)
 
 1. Consultant shall be able to download the file added with the request.
  1. The yet unaccepted consultation requests list view provides a button for retrieving files attached to the requests.
  1. The following sketch describes the information the view must contain with an example. [https://cloud.githubusercontent.com/assets/5450973/18546393/66ca27b2-7b46-11e6-9a8e-19884235cfb2.jpg](https://cloud.githubusercontent.com/assets/5450973/18546393/66ca27b2-7b46-11e6-9a8e-19884235cfb2.jpg)
 
 1. Consultant shall be able to accept a consultation request.
+ 1. The yet unaccepted consultation requests list view provides a button for accepting requests.
+ 1. The following sketch describes the list view and shows an example of the accept button. [https://cloud.githubusercontent.com/assets/5450973/18546393/66ca27b2-7b46-11e6-9a8e-19884235cfb2.jpg](https://cloud.githubusercontent.com/assets/5450973/18546393/66ca27b2-7b46-11e6-9a8e-19884235cfb2.jpg)
+
 1. Consultant shall be able to see all his/hers accepted consultation requests without appointment.
+ 1. This view is identical the unaccepted consultation requests view in all aspects except the fact the accept button in replaced with a button to determine a consultation.
+
 1. Consultant shall be able to set a time for consultation.
+ 1. The "accepted consultations without appointment" view provides a button for each of its entries for setting a time for the consultation. After pressing the button, a calendar is presented from which the consultant must pick the agreed upon time.
+
 1. Consultant shall be able to reject a previously accepted consultation.
+ 1. A list view is provided, that allows the consultant to reject consultations that have not yet happened.
+
 1. Consultant shall be able to see a list of all his pending appointments.
+ 1. A view is provided, that shows the appointments that have been agreed upon for consultations. The list provides the basic information about the request as other view and in addition the time of the appointment.
+ 1. A button is provided to select another time for the appointment. This works identically to the time picker in "accepted consultations without appointment" view.
+
 1. Consultant shall be able to edit the time of an appointment.
+ 1. A button is provided in the pending appointments list to select another time for the appointment. This works identically to the time picker in "accepted consultations without appointment" view.
+
 1. Consultant shall be able to see a list of past appointments without a submitted report.
+ 1. After appointments have taken place, the consultation requests move to this list view.
+ 1. The entries in this list have a button, which leads to a feedback form about the consultation. The consultants must fill such a form for each consultation they have provided to the students.
+
 1. Consultant shall be able to fill a report after consultation.
+ 1. Consultant can navigate to fill out a feedback form by going to the "past appointments without a submitted report" view.
+ 1. When clicking on them, they are presented with a form, which prompts them for information regarding the consultations.
+ 1. The feedback from contains questions about: element of discussion, materials, what was covered in consultation, short summary of consultation and several post consultation questions. The consultant can suggest a new consultation, mark whether a new appointment is scheduled and set the time and new consultant.
+ 1. A sketch regarding the contents of this form can be font behind the following link. [https://cloud.githubusercontent.com/assets/5450973/19147586/76c05656-8bc1-11e6-9c2f-e1d7c2f89e9a.jpg](https://cloud.githubusercontent.com/assets/5450973/19147586/76c05656-8bc1-11e6-9c2f-e1d7c2f89e9a.jpg)
+
 1. Consultant shall be able to see statistics about his past consultations.
 1. Consultant shall be able to see a list of materials.
 1. Consultant shall be able to submit a re-consultation request for a student.
