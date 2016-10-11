@@ -113,4 +113,4 @@ Web application that will provide a platform for consultation management.
  1. As the materials list is a collection of links, the admin can change the links.
 
 1. System shall authenticate users based on their roles.
- 1. The systems supports 3 kinds of users. **Unauthenticated users** can submit consultation requests (students), **consultants **can do the consultation process for requests they have accepted and **admins** have access to the overall statistics of the consultation process in addition.
+ 1. The systems supports 3 kinds of users. **Unauthenticated users** can submit consultation requests (students), **consultants** can do the consultation process for requests they have accepted and **admins** have access to the overall statistics of the consultation process in addition.
