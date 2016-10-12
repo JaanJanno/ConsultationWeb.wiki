@@ -2,7 +2,7 @@
 ## What is the goal of the application?
 Help the consultants of [AVOK](http://www.maailmakeeled.ut.ee/et/avok) to manage consultation requests. Collect data to provide statistics about consultations for AVOK.
 ## What is AVOK?
-AVOK, wich stands for "Centre for Academic Writing and Communication" in translation, is a department in the University of Tartu which aims to help students with their academic expression in writing and speech. They help students by conducting consultations for students, who need help in various forms of writing and speech in their academic works.
+AVOK, which stands for "Centre for Academic Writing and Communication" in translation, is a department in the University of Tartu which aims to help students with their academic expression in writing and speech. They help students by conducting consultations for students, who need help in various forms of writing and speech in their academic works.
 
 ## Who is going to use it?
 AVOK consultants and admins. Students requiring consultations.
