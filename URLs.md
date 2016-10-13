@@ -7,8 +7,11 @@
 
 ## See requests
 /requests - All incoming requests for all consultants. Cookie for id. Defaults to status INCOMING
+
 /requests/all - admin specific. see all requests in various stages. May accept parameters. 
+
 /requests/accepted - All accepted requests by logged in consultant. Cookie for id
+
 /requests/closed - All closed requests by logged in consultant. Cookie for id
 
 ## Detail
@@ -21,6 +24,7 @@
 
 # Feedback forms
 /feedback/consultant?requestID=consultationRequest
+
 /feedback/student?id=12&hash=dfdfgnk
 
 
@@ -33,10 +37,13 @@
 
 ## login logout
 /login
+
 /logout
 
 /accounts - General page for one user
+
 /accounts/manage - Admin specific. See all accounts. Activate/deactivate
+
 /accounts/create - Admin view to create new account
 
 /accounts/edit
