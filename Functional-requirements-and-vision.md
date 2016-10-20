@@ -126,3 +126,4 @@ Web application that will provide a platform for consultation management.
  1. Feedback from student and consultant in the bottom for completed consultations.
  1. If it is a re-consultation it has a link to the previous consultation.
  1. If a re-consultation takes place for it, it has a link to it.
+ 1. Name of consultant who accepted the request.
