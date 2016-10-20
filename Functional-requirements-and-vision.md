@@ -119,3 +119,10 @@ Web application that will provide a platform for consultation management.
 
 1. System shall authenticate users based on their roles.
  1. The systems supports 3 kinds of users. **Unauthenticated users** can submit consultation requests (students), **consultants** can do the consultation process for requests they have accepted and **admins** have access to the overall statistics of the consultation process in addition.
+
+1. Users shall be able to see a detail view for consultation requests.
+ 1. It contains all the data regarding the request from the model.
+ 1. Dates for requesting, accepting, arranging appointment and completion.
+ 1. Feedback from student and consultant in the bottom for completed consultations.
+ 1. If it is a re-consultation it has a link to the previous consultation.
+ 1. If a re-consultation takes place for it, it has a link to it.
