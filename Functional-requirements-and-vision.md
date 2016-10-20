@@ -111,7 +111,7 @@ Web application that will provide a platform for consultation management.
  1. In the statistics view, there exists a button for exporting the data in csv format to download.
 
 1. Admin shall be able to manage consultant accounts.
- 1. The admin can add and deactivate accounts of consultants.
+ 1. The admin can add, activate and deactivate accounts of consultants.
 
 1. Admin shall be able to edit the list of materials.
  1. The admin has a list view, that supports adding entries to the materials list view.
