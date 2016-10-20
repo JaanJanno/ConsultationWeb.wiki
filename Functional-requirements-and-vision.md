@@ -134,3 +134,9 @@ Web application that will provide a platform for consultation management.
  1. The calendar will display the time, place and consultant of the meeting. 
  1. The calendar item is clickable and will link to the consultationRequest details page.
  1. The calendar is filterable by consultant.
+
+1. The admin can see all completed consultations
+ 1. The consultations are visible in a list.
+ 1. The URL is /requests/admin/COMPLETED
+ 1. Each consultation has a details button, that will show the details.
+ 1. The columns are name, consultant name, consultant feedback YES/NO, student feedback YES/NO, details button.
