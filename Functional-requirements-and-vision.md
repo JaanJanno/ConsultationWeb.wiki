@@ -140,3 +140,9 @@ Web application that will provide a platform for consultation management.
  1. The URL is /requests/admin/COMPLETED
  1. Each consultation has a details button, that will show the details.
  1. The columns are name, consultant name, consultant feedback YES/NO, student feedback YES/NO, details button.
+
+1. The consultant can see all their completed consultations
+ 1. The consultations are visible in a list.
+ 1. The URL is /requests/COMPLETED
+ 1. Each consultation has a details button, that will show the details.
+ 1. The columns are name, consultant name, consultant feedback YES/NO, student feedback YES/NO, details button.
