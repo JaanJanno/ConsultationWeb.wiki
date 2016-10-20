@@ -101,11 +101,11 @@ Web application that will provide a platform for consultation management.
 
 1. Admin shall be able to see general statistics about consultations.
  1. The system will provide statistics that take into account all the consultations that have taken place.
- 1. The statistics can be over a period of time specified by the user (monthly, yearly).
- 1. **The exact needs still need to be specified by the customer.**
+ 1. The statistics page is accessible from the left side menu at /statistics
+ 1. There are 4 info boxes visible: Incoming requests for time, accepted requests for time, scheduled meetings for time and completed for time. The info boxes show the status change for this period. The statistics can be over a period of time specified by the user (today, weekly, monthly, all time).
 
-1. Admin shall be able to filter statistics by time.
- 1. The general statistics can be over a period of time specified by the user (monthly, yearly).
+1. ~~Admin shall be able to filter statistics by time.~~
+ 1. The statistics can be over a period of time specified by the user (today, weekly, monthly, all time).
 
 1. Admin shall be able to export statistics in csv format.
  1. In the statistics view, there exists a button for exporting the data in csv format to download.
@@ -127,3 +127,10 @@ Web application that will provide a platform for consultation management.
  1. If it is a re-consultation it has a link to the previous consultation.
  1. If a re-consultation takes place for it, it has a link to it.
  1. Name of consultant who accepted the request.
+
+1. The admin can see the meeting schedule of all the consultants
+ 1. The meeting schedule is displayed as a calendar.
+ 1. The schedule is visible at /statistics, under the general statistics info boxes.
+ 1. The calendar will display the time, place and consultant of the meeting. 
+ 1. The calendar item is clickable and will link to the consultationRequest details page.
+ 1. The calendar is filterable by consultant.
