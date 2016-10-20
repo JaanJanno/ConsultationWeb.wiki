@@ -17,11 +17,16 @@ Web application that will provide a platform for consultation management.
 
 1. Students shall be able to make a consultation request via form.
  1. The form presents to the user some necessary data fields about what they need consultation about. 
- 1. The information contains the name, email, department, level, type of work for which consultation is needed, additional comments and a file upload. 
+ 1. The information contains, in this order, the name, email, study programme (example Software Engineering), study level (previously level), department, language, text type, file upload, additional comments. 
+ 1. Study programme, text type are text fields.
+ 1. Study level is a dropdown list with options like 1st year Bachelors, 2nd year Bachelors, 3rd year Bachelors, x year Masters, Doctor.
+ 1. Department and language are a dropdown lists. 
+ 1. All form elements must have a tooltip to display help text.
  1. A sketch describing the form can be found on the following link: [https://cloud.githubusercontent.com/assets/5450973/18546480/dcd86ffe-7b46-11e6-9463-b6d4dad33bf5.jpg](https://cloud.githubusercontent.com/assets/5450973/18546480/dcd86ffe-7b46-11e6-9463-b6d4dad33bf5.jpg)
 
 1. Student shall be able to upload his work along with the request.
  1. The form for submitting a consultation request contains a button, which prompts the user to pick a file, which is relevant to the consultation (a thesis sketch for example, which the student need help with).
+ 1. The maximum file size is 50 MB.
  1. A sketch, which shows the file upload button as well, describing the form can be found on the following link: [https://cloud.githubusercontent.com/assets/5450973/18546480/dcd86ffe-7b46-11e6-9463-b6d4dad33bf5.jpg](https://cloud.githubusercontent.com/assets/5450973/18546480/dcd86ffe-7b46-11e6-9463-b6d4dad33bf5.jpg)
 
 1. Student shall be able to  fill a feedback form after consultation.
