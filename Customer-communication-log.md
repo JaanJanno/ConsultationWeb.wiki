@@ -6,6 +6,10 @@ We assembled some sketches about what the views in the application should contai
 
 **26th of September** - ~10 minutes. A quick non planned conversation with the customer about our progress.
 
+**19th of October** - A meeting with a duration of about 1 hour and 45 minutes. We started by discussing how the customer would prefer us to introduce AVOK in the intermediate presentation. We continued by doing a demo of the current state of the project. 
+The customer first pointed out several changes that would be needed in the forms in the application. The wording and order in the request form was changed. It was changed what the feedback forms would contain.
+It was also discussed what the statistics pages would contain for the admin. The statistics page was to allow filtering by various time spans and provide statistics about the workflow of the consultants by showing number of consultations is specific stages in their life cycle. It would also contain a calendar showing future consultations and allowing filtering by consultant.
+
 ## E-mail exchanges 
 
 _Note that a number of e-mails that discuss the same thing are summed to one entry to avoid clutter._
@@ -19,3 +23,7 @@ _Note that a number of e-mails that discuss the same thing are summed to one ent
 **~6-7th of October** - Sent mock-ups about post-consultation forms to the customer to ask for feedback about their appropriateness. Received feedback on 7th of October from customer about mock-ups sent on 6th of October - The customer specified that “what did you cover” field in the forms should be fill in blank fields. Else looked correct.
 
 **~11th of October** - Setting up a new appointment to discuss the progress in detail. Did not yet reach an agreement on a time that fits both parties.
+
+**12th of October** - Agreed upon the time when the next meeting with the customer would take place. It was agreed that the time of the meeting will be the 19th of October at 12:00 in the afternoon.
+
+**21st of October** - Received graphics from the customer for use in the web application front end.
