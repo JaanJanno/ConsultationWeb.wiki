@@ -1,10 +1,11 @@
 ## Technology
 * Backend web server is written in Java/Spring framework.
-* Frontend server is written in Angular JS.
+* Frontend is written using Thymeleaf.
 * Servers are hosted on Heroku for development phase. If the University of Tartu provides means of hosting, they will be hosted on their server.
 * Database is PostgreSQL.
 * CVS: GitHub
 * HTML5 standard is used
+* Lombock is used to generate boilerplate codes.
 
 ## Measurable non-functional requirements
 1. The language of the application shall be  in English primarily.
