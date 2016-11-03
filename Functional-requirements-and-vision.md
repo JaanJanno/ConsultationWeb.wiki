@@ -36,9 +36,8 @@ Web application that will provide a platform for consultation management.
  1. A sketch, which shows example contents for the form, can be found on the following link: [https://cloud.githubusercontent.com/assets/5450973/19147574/6853042e-8bc1-11e6-881a-5c67fccd8837.jpg](https://cloud.githubusercontent.com/assets/5450973/19147574/6853042e-8bc1-11e6-881a-5c67fccd8837.jpg)
 
 1. System shall be able to sends a reminder e-mail to student about time of consultation.
- 1. The email, which the student provided when making the consultation request originally is stored in the server. When this part of the process is reached, the system will use the stored email to send a message to the student to fill out a feedback form.
- 1. The email contains a link towards the web application, which serves the form to the student.
- 1. After the student fills the form and presses Accept, the server stores the result of the feedback for processing later.
+ 1. The email will be sent after the consultant has set a time for the consultation.
+ 1. The email will contain the time and place of the meeting.
 
 1. Consultant shall be able to see all consultation requests in a list.
  1. The consultant sees a list that contains all the consultation requests the students have submitted, which have not yet been accepted by another consultant.
