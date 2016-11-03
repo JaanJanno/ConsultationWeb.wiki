@@ -146,3 +146,6 @@ Web application that will provide a platform for consultation management.
  1. The URL is /requests/COMPLETED
  1. Each consultation has a details button, that will show the details.
  1. The columns are name, consultant name, consultant feedback YES/NO, student feedback YES/NO, details button.
+
+1. All users of the system can select a display language
+ 1. The languages are English and Estonian
