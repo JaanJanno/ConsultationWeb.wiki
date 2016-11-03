@@ -148,3 +148,10 @@ Web application that will provide a platform for consultation management.
 
 1. All users of the system can select a display language
  1. The languages are English and Estonian
+
+1. Administrators shall be able to create new accounts
+ 1. Administrator enters the email of the new consultant/admin
+ 1. The system sends an URL to the email for setting up the account to the user.
+
+1. Users can set up their accounts from form URL received in email
+ 1. The user is presented with a form to set all user information.
