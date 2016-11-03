@@ -1,5 +1,7 @@
 # Students can make a consultation request via form.
 
+##Functional requirement 1##
+
 ### Preconditions
 The student has navigated to the web page of the consultation request form.
 
@@ -13,6 +15,8 @@ The system adds the request to the list of all incoming consultation requests.
 ![Submit request](https://cloud.githubusercontent.com/assets/5450973/18546480/dcd86ffe-7b46-11e6-9463-b6d4dad33bf5.jpg)
 
 # Consultant can accept a consultation request.
+
+##Functional requirement 7##
 
 ### Preconditions
 The consultant has logged in.
@@ -35,6 +39,8 @@ In case that essential information is missed in the request submission is not po
 
 # Consultant can submit a feedback form post-consultation.
 
+##Functional requirement 14##
+
 ### Preconditions
 The consultant has logged in.
 The consultant is on the "consultations awaiting feedback page".
@@ -49,6 +55,8 @@ The consultation feedback request is closed and moved away from the consultation
 ![Consultant-feedback-accept](https://cloud.githubusercontent.com/assets/5450973/19147586/76c05656-8bc1-11e6-9c2f-e1d7c2f89e9a.jpg)
 
 # Student can submit a feedback form post-consultation.
+
+##Functional requirement 3##
 
 ### Preconditions
 The student has received an email with the feedback link.
