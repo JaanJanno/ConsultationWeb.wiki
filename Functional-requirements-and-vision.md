@@ -59,7 +59,8 @@ Web application that will provide a platform for consultation management.
  1. This view is identical the unaccepted consultation requests view in all aspects except the fact the accept button in replaced with a button to determine a consultation.
 
 1. Consultant shall be able to set a time for consultation.
- 1. The "accepted consultations without appointment" view provides a button for each of its entries for setting a time for the consultation. After pressing the button, a calendar is presented from which the consultant must pick the agreed upon time.
+ 1. The "accepted consultations without appointment" view provides a button for each of its entries for setting a time for the consultation. After pressing the button, a view with a calendar is presented from which the consultant must pick the agreed upon time.
+ 1. The view is accessible from an accepted consultation details page.
 
 1. Consultant shall be able to reject a previously accepted consultation.
  1. A list view is provided, that allows the consultant to reject consultations that have not yet happened.
