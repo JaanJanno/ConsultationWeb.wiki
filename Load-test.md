@@ -1,6 +1,6 @@
 ###Introduction
 
-The following load test was conducted on the production environment on avok.herokuapp.com
+The following load test was conducted on the production environment on [avok.herokuapp.com](avok.herokuapp.com)
 
 It was done in Selenium tests in a Java code, which can be seen in the end of this document. The recorded time includes selenium traversing the index page and request form page and submitting a filled form and receiving a response.
 
