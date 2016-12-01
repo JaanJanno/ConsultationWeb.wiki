@@ -22,6 +22,12 @@ Maximum duration: 3508
 
 Standard deviation: 324.4244638237
 
+##Conclusion
+
+It can be seen, that the application rather stably takes about 2 seconds for creating one request. Note that this includes 3 HTTP requests - index page, form page, form submit.
+
+The related non-functional requirement mentioned the application needs to withstand ~30 requests per month. Considering this, the requirement is fulfilled, because this test made 100 requests and in a short time.
+
 ###Code
 
 The code for the load test is the following.
