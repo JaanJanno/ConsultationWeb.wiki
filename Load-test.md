@@ -4,9 +4,11 @@ The following load test was conducted on the production environment on avok.hero
 
 It was done in Selenium tests in a Java code, which can be seen in the end of this document. The recorded time includes selenium traversing the index page and request form page and submitting a filled form and receiving a response.
 
+The test consists of 100 consecutive consultation requests being submitted.
+
 ###Graph
 
-
+![Graph](https://cloud.githubusercontent.com/assets/5450973/20796037/ec0755f8-b7dc-11e6-87fb-10beb6cd0a06.png)
 
 ###Statistics
 
