@@ -10,7 +10,7 @@
 ## Measurable non-functional requirements
 1. The language of the application shall be  in English primarily.
 2. The server shall be able to handle ~30 consultation processes per month.
-3. The front-end shall support Android version 4+ mobile devices.
+3. ~~The front-end shall support Android version 4+ mobile devices.~~ Not needed, requirements changed
 4. Version 53+ of Chrome, version 49+ of Firefox and version 11+ of Internet Explorer shall be supported.
 5. The code quality shall allow other programmers to maintain the code later.
 6. Code shall be written in a modular fashion to simplify unit testing.
