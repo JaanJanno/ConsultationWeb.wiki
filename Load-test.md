@@ -2,6 +2,8 @@
 
 The following load test was conducted on the production environment on [avok.herokuapp.com](avok.herokuapp.com)
 
+The related non-functional requirement this load test aims to check is the need to withstand ~30 requests per month. 
+
 It was done in Selenium tests in a Java code, which can be seen in the end of this document. The recorded time includes selenium traversing the index page and request form page and submitting a filled form and receiving a response.
 
 The test consists of 100 consecutive consultation requests being submitted.
@@ -24,7 +26,7 @@ Standard deviation: 324.4244638237
 
 ###Conclusion
 
-It can be seen, that the application rather stably takes about 2 seconds for creating one request. Note that this includes 3 HTTP requests - index page, form page, form submit.
+It can be seen, that the application rather stably takes about 2 seconds for creating one request. Note that this includes 3 HTTP requests - index page, form page, form submit. All of the requests succeeded.
 
 The related non-functional requirement mentioned the application needs to withstand ~30 requests per month. Considering this, the requirement is fulfilled, because this test made 100 requests and in a short time.
 
