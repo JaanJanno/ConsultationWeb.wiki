@@ -33,7 +33,7 @@ The related non-functional requirement mentioned the application needs to withst
 ###Code
 
 The code for the load test is the following.
-
+```
 import java.util.regex.Pattern;
 import java.util.concurrent.TimeUnit;
 import org.junit.*;
@@ -134,4 +134,4 @@ public class Testy {
 	}
 
 }
-
+```
