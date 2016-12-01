@@ -34,105 +34,104 @@ The related non-functional requirement mentioned the application needs to withst
 
 The code for the load test is the following.
 
-> > import java.util.regex.Pattern;
-> > import java.util.concurrent.TimeUnit;
-> > import org.junit.*;
-> > import static org.junit.Assert.*;
-> > import static org.hamcrest.CoreMatchers.*;
-> > import org.openqa.selenium.*;
-> > import org.openqa.selenium.firefox.FirefoxDriver;
-> > import org.openqa.selenium.support.ui.Select;
+import java.util.regex.Pattern;
+import java.util.concurrent.TimeUnit;
+import org.junit.*;
+import static org.junit.Assert.*;
+import static org.hamcrest.CoreMatchers.*;
+import org.openqa.selenium.*;
+import org.openqa.selenium.firefox.FirefoxDriver;
+import org.openqa.selenium.support.ui.Select;
 
-> > public class Testy {
+public class Testy {
 
-> > 	private WebDriver driver;
-> > 	private String baseUrl;
-> > 	private boolean acceptNextAlert = true;
-> > 	private StringBuffer verificationErrors = new StringBuffer();
+	private WebDriver driver;
+	private String baseUrl;
+	private boolean acceptNextAlert = true;
+	private StringBuffer verificationErrors = new StringBuffer();
 
-> > 	@Before
-> > 	public void setUp() throws Exception {
-> > 		System.setProperty("webdriver.gecko.driver", "C:\\Apps\\geckodriver-v0.11.1-win64\\geckodriver.exe");
-> > 		driver = new FirefoxDriver();
-> > 		baseUrl = "http://avok.herokuapp.com/";
-> > 		driver.manage().timeouts().implicitlyWait(30, TimeUnit.SECONDS);
-> > 	}
+	@Before
+	public void setUp() throws Exception {
+		System.setProperty("webdriver.gecko.driver", "C:\\Apps\\geckodriver-v0.11.1-win64\\geckodriver.exe");
+		driver = new FirefoxDriver();
+		baseUrl = "http://avok.herokuapp.com/";
+		driver.manage().timeouts().implicitlyWait(30, TimeUnit.SECONDS);
+	}
 
-> > 	@Test
-> > 	public void doIt() throws Exception {
-> > 		long time = System.currentTimeMillis();
-> > 		long start = time;
-> > 		for (int i = 0; i < 100; i++) {
-> > 			makeRequest();
-> > 			long newTime = System.currentTimeMillis();
-> > 			System.out.println(newTime-start);
-> > 			time = newTime;
-> > 		}
-> > 	}
+	@Test
+	public void doIt() throws Exception {
+		long time = System.currentTimeMillis();
+		long start = time;
+		for (int i = 0; i < 100; i++) {
+			makeRequest();
+			long newTime = System.currentTimeMillis();
+			System.out.println(newTime-start);
+			time = newTime;
+		}
+	}
 
-> > 	public void makeRequest() throws Exception {
-> > 		driver.get(baseUrl + "/");
-> > 		driver.findElement(By.xpath("//a[contains(text(),'Request\n									form')]")).click();
-> > 		driver.findElement(By.id("name")).clear();
-> > 		driver.findElement(By.id("name")).sendKeys("Dj. Mazko");
-> > 		driver.findElement(By.id("email")).clear();
-> > 		driver.findElement(By.id("email")).sendKeys("mail@mail.com");
-> > 		driver.findElement(By.id("programme")).clear();
-> > 		driver.findElement(By.id("programme")).sendKeys("asd");
-> > 		new Select(driver.findElement(By.id("degree"))).selectByVisibleText("Msc");
-> > 		new Select(driver.findElement(By.id("department"))).selectByVisibleText("Faculty of Science and Technology");
-> > 		new Select(driver.findElement(By.id("language"))).selectByVisibleText("Estonian");
-> > 		driver.findElement(By.cssSelector("option[value=\"Estonian\"]")).click();
-> > 		driver.findElement(By.id("textType")).clear();
-> > 		driver.findElement(By.id("textType")).sendKeys("asd");
-> > 		driver.findElement(By.cssSelector("div.note-editable.panel-body")).click();
-> > 		driver.findElement(By.cssSelector("input.btn.btn-primary")).click();
-> > 	}
+	public void makeRequest() throws Exception {
+		driver.get(baseUrl + "/");
+		driver.findElement(By.xpath("//a[contains(text(),'Request\n									form')]")).click();
+		driver.findElement(By.id("name")).clear();
+		driver.findElement(By.id("name")).sendKeys("Dj. Mazko");
+		driver.findElement(By.id("email")).clear();
+		driver.findElement(By.id("email")).sendKeys("mail@mail.com");
+		driver.findElement(By.id("programme")).clear();
+		driver.findElement(By.id("programme")).sendKeys("asd");
+		new Select(driver.findElement(By.id("degree"))).selectByVisibleText("Msc");
+		new Select(driver.findElement(By.id("department"))).selectByVisibleText("Faculty of Science and Technology");
+		new Select(driver.findElement(By.id("language"))).selectByVisibleText("Estonian");
+		driver.findElement(By.cssSelector("option[value=\"Estonian\"]")).click();
+		driver.findElement(By.id("textType")).clear();
+		driver.findElement(By.id("textType")).sendKeys("asd");
+		driver.findElement(By.cssSelector("div.note-editable.panel-body")).click();
+		driver.findElement(By.cssSelector("input.btn.btn-primary")).click();
+	}
 
-> > 	@After
-> > 	public void tearDown() throws Exception {
-> > 		driver.close();
-> > 		driver.quit();
+	@After
+	public void tearDown() throws Exception {
+		driver.close();
+		driver.quit();
 
-> > 		String verificationErrorString = verificationErrors.toString();
-> > 		if (!"".equals(verificationErrorString)) {
-> > 			fail(verificationErrorString);
-> > 		}
-> > 	}
+		String verificationErrorString = verificationErrors.toString();
+		if (!"".equals(verificationErrorString)) {
+			fail(verificationErrorString);
+		}
+	}
 
-> > 	private boolean isElementPresent(By by) {
-> > 		try {
-> > 			driver.findElement(by);
-> > 			return true;
-> > 		} catch (NoSuchElementException e) {
-> > 			return false;
-> > 		}
-> > 	}
+	private boolean isElementPresent(By by) {
+		try {
+			driver.findElement(by);
+			return true;
+		} catch (NoSuchElementException e) {
+			return false;
+		}
+	}
 
-> > 	private boolean isAlertPresent() {
-> > 		try {
-> > 			driver.switchTo().alert();
-> > 			return true;
-> > 		} catch (NoAlertPresentException e) {
-> > 			return false;
-> > 		}
-> > 	}
+	private boolean isAlertPresent() {
+		try {
+			driver.switchTo().alert();
+			return true;
+		} catch (NoAlertPresentException e) {
+			return false;
+		}
+	}
 
-> > 	private String closeAlertAndGetItsText() {
-> > 		try {
-> > 			Alert alert = driver.switchTo().alert();
-> > 			String alertText = alert.getText();
-> > 			if (acceptNextAlert) {
-> > 				alert.accept();
-> > 			} else {
-> > 				alert.dismiss();
-> > 			}
-> > 			return alertText;
-> > 		} finally {
-> > 			acceptNextAlert = true;
-> > 		}
-> > 	}
+	private String closeAlertAndGetItsText() {
+		try {
+			Alert alert = driver.switchTo().alert();
+			String alertText = alert.getText();
+			if (acceptNextAlert) {
+				alert.accept();
+			} else {
+				alert.dismiss();
+			}
+			return alertText;
+		} finally {
+			acceptNextAlert = true;
+		}
+	}
 
-> > }
-
+}
 
