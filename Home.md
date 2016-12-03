@@ -16,8 +16,12 @@
 
 [Test user credentials](Test-credentials)
 
+## Peer review
 [Peer review](https://github.com/pardiralli-dev/pardiralli/wiki/Peer-review) for this project
 
-[Peer review](Peer-review)
+[Peer review response](Peer-Review-Response)
 
+[Peer review](Peer-review) made by us
+
+## Non-functional requirement verification
 [Load test results](Load-test)
