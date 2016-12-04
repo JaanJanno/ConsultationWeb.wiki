@@ -62,14 +62,14 @@ Web application that will provide a platform for consultation management.
  1. The "accepted consultations without appointment" view provides a button for each of its entries for setting a time for the consultation. After pressing the button, a view with a calendar is presented from which the consultant must pick the agreed upon time.
  1. The view is accessible from an accepted consultation details page.
 
-1. Consultant shall be able to reject a previously accepted consultation.
+1. ~~Consultant shall be able to reject a previously accepted consultation.~~
  1. A list view is provided, that allows the consultant to reject consultations that have not yet happened.
 
 1. Consultant shall be able to see a list of all his pending appointments.
  1. A view is provided, that shows the appointments that have been agreed upon for consultations. The list provides the basic information about the request as other view and in addition the time of the appointment.
  1. A button is provided to select another time for the appointment. This works identically to the time picker in "accepted consultations without appointment" view.
 
-1. Consultant shall be able to edit the time of an appointment.
+1. ~~Consultant shall be able to edit the time of an appointment.~~
  1. A button is provided in the pending appointments list to select another time for the appointment. This works identically to the time picker in "accepted consultations without appointment" view.
 
 1. Consultant shall be able to see a list of past appointments without a submitted report.
@@ -82,7 +82,7 @@ Web application that will provide a platform for consultation management.
  1. The feedback from contains questions about: element of discussion, materials, what was covered in consultation, short summary of consultation and several post consultation questions. The consultant can suggest a new consultation, mark whether a new appointment is scheduled and set the time and new consultant.
  1. A sketch regarding the contents of this form can be font behind the following link. [https://cloud.githubusercontent.com/assets/5450973/19147586/76c05656-8bc1-11e6-9c2f-e1d7c2f89e9a.jpg](https://cloud.githubusercontent.com/assets/5450973/19147586/76c05656-8bc1-11e6-9c2f-e1d7c2f89e9a.jpg)
 
-1. Consultant shall be able to see statistics about his past consultations.
+1. ~~Consultant shall be able to see statistics about his past consultations.~~
  1. The system will provide statistics that take into account all the consultations that have taken place.
  1. The statistics can be over a period of time specified by the user (monthly, yearly).
  1. **The exact needs still need to be specified by the customer.**
