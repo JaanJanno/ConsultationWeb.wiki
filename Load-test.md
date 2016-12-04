@@ -16,11 +16,11 @@ The test consists of 100 consecutive consultation requests being submitted.
 
 All parameters in **milliseconds**.
 
-Average duration: 2231.86
+Average duration: 2231.86 ms
 
-Minimum duration: 1903
+Minimum duration: 1903 ms
 
-Maximum duration: 3508
+Maximum duration: 3508 ms
 
 Standard deviation: 324.4244638237
 
