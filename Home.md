@@ -25,3 +25,4 @@
 
 ## Non-functional requirement verification
 [Load test results](Load-test)
+[Web browser compatibility test](Web-browser-compatibility-test)
