@@ -8,6 +8,10 @@ We assembled some sketches about what the views in the application should contai
 
 **19th of October** - A meeting with a duration of about 1 hour and 45 minutes. We started by discussing how the customer would prefer us to introduce AVOK in the intermediate presentation. We continued by doing a demo of the current state of the project. 
 
+**18th of November** - A meeting with a duration of about 30 minutes. A walk-through was made with the customer through the system to show the current progress. The customer was happy with the progress. Customer made a promise to provide us an university mail account for the application and specify what exactly is in exported CSV files.
+
+**6th of December** - A meeting with a duration of about 30 minutes. A walk-through was made with the customer through the system to show the end result of the project. The customer claimed the outcome somewhat exceeded his expectation.
+
 The customer first pointed out several changes that would be needed in the forms in the application. The wording and order in the request form was changed. It was changed what the feedback forms would contain.
 
 It was also discussed what the statistics pages would contain for the admin. The statistics page was to allow filtering by various time spans and provide statistics about the workflow of the consultants by showing number of consultations is specific stages in their life cycle. It would also contain a calendar showing future consultations and allowing filtering by consultant.
@@ -29,3 +33,9 @@ _Note that a number of e-mails that discuss the same thing are summed to one ent
 **12th of October** - Agreed upon the time when the next meeting with the customer would take place. It was agreed that the time of the meeting will be the 19th of October at 12:00 in the afternoon.
 
 **21st of October** - Received graphics from the customer for use in the web application front end.
+
+**28th of November** - The customer provided an university email address for us for integrating with the application.
+
+**30th of November to 1st of December** - Discussion about the contents of the CSV file. An agreement was made about the contents.
+
+**5th of December** - Arranged last meeting to show the end result of the project.
