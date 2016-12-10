@@ -2,7 +2,7 @@
 
 ##  The team has gone through the project lifecycle and evaluated the progress. 
 
-This project has been done in 4 iterations, and we have met our customer in each iteration, to make sure we consider his point of view in the project as it goes on. We started with definition of main usecases, non-functionality requirements in the first iteration. In each iteration, we provide some new functionalities. The core functionalities which get implemented are in this project were submitting a request, schedule the request, receive feedback, extract statistics.    
+This project has been done in 4 iterations, and we have met our customer in each iteration, to make sure we consider his point of view in the project as it goes on. We started with definition of main usecases, non-functionality requirements in the first iteration. In each iteration, we provide some new functionalities. The core functionalities which get implemented are _**submitting a request, schedule the request, receive feedback, extract statistics**_.    
 
 ##  what should have been done differently
 
@@ -14,7 +14,7 @@ Also, we first tired to make a REST application, but later we changed our mind a
 
 ### Iteration one:
  Decision about main functionalities to implement. Technologies in use, and responsibilities of each person in the team.
-Iteration two:
+### Iteration two:
  Using Angular2, as a front-end application, which communicates with a REST application, or simply use Thymeleaf, and spring mvc. Also, the security approach was question (Spring security, vs simple authentication)
 
 ### Iteration three:
