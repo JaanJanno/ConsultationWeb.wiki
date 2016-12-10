@@ -1,31 +1,36 @@
 # Project Summary
 
-## Explain the purpose of the solution: what is the problem, what is your solution and who is going to be the end user.
-
-###  who is going to be the end user
- AVOK- Centre for Academic Writing and Communication is a part of College of Foreign Languages and Cultures if University of Tartu. This organization tries to provide some consultation for students regarding any kind of written presentation (like thesis, essay, article, etc.) 
-
-### what is the problem
- AVOK used to have a business process which starts when a consultation request from a student receives, and finishes when the student does not ask for extra meeting about his written presentation.
-
-There is also, an "Admin" role in the AVOK, who should be able to extract some statistic regarding all of the consultations. This statistic is about the number of consultations and their current states during the last different period of times (last day, last week, last month, overall).
-
-AVOK used to have semi-automatic system. In this system, the student simply sends an email and ask for a consultation, and the rest of process happened with human resources. Not surprisingly, managing the whole activities of the consultants and extracting the data are not easy. We have developed an environment to automatically change the state of each request as long as it is passing its lifecycle. Such system helps the admin to extract the statistic, control consultants accounts, and reduce the interaction between admin and consultants when a new request receives. Additionally, it provides an orgnazied approach to consider the activity of consultants, and satisfaction of students using the feedbacks. 
-
-
 ##  The team has gone through the project lifecycle and evaluated the progress. 
 
+This project has been done in 4 iterations, and we have met our customer in each iteration, to make sure we consider his point of view in the project as it goes on. We started with definition of main usecases, non-functionality requirements in the first iteration. In each iteration, we provide some new functionalities. The core functionalities which get implemented are in this project were submitting a request, schedule the request, receive feedback, extract statistics.    
 
 ##  what should have been done differently
 
+We tried to follow the agile models in the development phase, so we tried to provide less documentation, and informal meetings. Maybe, we should add more documentation like the state diagram of a request, or BPMN of the whole process (this one is done later). In the future, this system maybe get maintain not by this team, so extra documents can be useful.
+
+Also, we first tired to make a REST application, but later we changed our mind and remove all the REST related codes. It is always useful, to have a REST application, I think, we could simply left the REST codes, or at most comment them out. 
 
 ##  what decision should have been made at which stages
+
+### Iteration one:
+ Decision about main functionalities to implement. Technologies in use, and responsibilities of each person in the team.
+Iteration two:
+ Using Angular2, as a front-end application, which communicates with a REST application, or simply use Thymeleaf, and spring mvc. Also, the security approach was question (Spring security, vs simple authentication)
+
+### Iteration three:
+
+### Iteration four:
+
+
 
 
 ##  what went well
 
+We successfully managed to develop the whole application. It is also well tested, both for unit test, and integrated tests. The customer is also satisfied with the final product.
+
 
 ## what kind of changes were made and what triggered those changes
 
+At the begingin, we had a plan to implement the front-end using Angular2 with Typescript, but we have faced with a problem in deployment phase of front-end, and because of lack of the time we switch from REST, and Angular2, to only spring mvc, and Thymeleaf.
 
 ##  customer's opinion present about what are his/her plans with the project after the course finishes.
