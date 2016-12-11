@@ -1,18 +1,18 @@
 Submit a request:
 
-![student submit a request for consultation](https://raw.githubusercontent.com/JaanJanno/ConsultationWeb/9c11a08e1fd475d7f1f5116d6a26b61a79d1602e/pic/request.jpg)
+![student submit a request for consultation](https://cloud.githubusercontent.com/assets/4312244/21079833/c3e2849a-bfa6-11e6-95ff-580a49ec6437.jpg)
 
 
 Consultant sign in:
 
-![](https://raw.githubusercontent.com/JaanJanno/ConsultationWeb/9c11a08e1fd475d7f1f5116d6a26b61a79d1602e/pic/log%20in.jpg)
+![](https://cloud.githubusercontent.com/assets/4312244/21079834/c3e2ba82-bfa6-11e6-998e-56490a1a2f6c.jpg)
 
 
 Consultant find the new requests:
 
-![](https://raw.githubusercontent.com/JaanJanno/ConsultationWeb/9c11a08e1fd475d7f1f5116d6a26b61a79d1602e/pic/consultant%20account.jpg)
+![](https://cloud.githubusercontent.com/assets/4312244/21079835/c3e387f0-bfa6-11e6-9123-1093df2e13fd.jpg)
 
 
 Consultant accept the request:
 
-![](https://raw.githubusercontent.com/JaanJanno/ConsultationWeb/9c11a08e1fd475d7f1f5116d6a26b61a79d1602e/pic/accepted%20requests.jpg)
+![](https://cloud.githubusercontent.com/assets/4312244/21079832/c3e2890e-bfa6-11e6-9f5c-d0e50310f9a0.jpg)
