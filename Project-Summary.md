@@ -7,6 +7,9 @@ The project turned out like I envisioned it from the start of September - a simp
 ### Salman
 This project has been done in 4 iterations, and we have met our customer in each iteration, to make sure we consider his point of view in the project as it goes on. We started with definition of main usecases, non-functionality requirements in the first iteration. In each iteration, we provide some new functionalities. The core functionalities which get implemented are _**submitting a request, schedule the request, receive feedback, extract statistics**_.    
 
+### Jaan
+I'm generally happy with the result. The end result is pretty much what we agreed to in the beginning with the customer.
+
 ##  What should have been done differently
 ### Tõnis
 First I would say that the progress would have been much quicker and with better quality had only me and Jaan done the project together. It would have much less stressful for everyone involved.
@@ -16,20 +19,22 @@ Third, I think the decision to try Angular was a mistake that cost us a week of 
 ### Salman
 We tried to follow the agile models in the development phase, so we tried to provide less documentation, and informal meetings. Maybe, we should add more documentation like the state diagram of a request, or BPMN of the whole process (this one is done later). In the future, this system maybe get maintain not by this team, so extra documents can be useful.
 
-Also, we first tired to make a REST application, but later we changed our mind and remove all the REST related codes. It is always useful, to have a REST application, I think, we could simply left the REST codes, or at most comment them out. 
+Also, we first tired to make a REST application, but later we changed our mind and remove all the REST related codes. It is always useful, to have a REST application, I think, we could simply left the REST codes, or at most comment them out.
+
+### Jaan
+What I'm a bit unhappy with is that the code is quite sparsely commented. Probably comes from the fact that we have 1 member less in the team, so some things needed to be rushed more.
 
 ##  What decision should have been made at which stages
 
 ### Iteration one:
 
+Should not have tried to implement separate REST backend and Angular frontend in the beginning, but gone with the simpler Thymeleaf approach - this cost a fair bit of time.
+
 ### Iteration two:
-Spring Security should have been implemented from the start as our own solution turned out to be inadequate.
+
 ### Iteration three:
 
 ### Iteration four:
-
-
-
 
 ##  What went well
 We successfully managed to develop the whole application. The customer is also satisfied with the final product.
