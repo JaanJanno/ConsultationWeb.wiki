@@ -44,7 +44,6 @@ We had weekly meetings on Thursdays after the tutoring session during which the 
 Overall, we got everything done well, which is reflected in our grades.
 
 ## What kind of changes were made and what triggered those changes
-The original plan was for Jaan to be the team lead. As time went on, Tõnis took on more responsibilities, until he was the de facto team lead.
 
 The original architecture of the application was a simple Spring application with Thymeleaf. At the insistence of Salman we decided to go with a REST server with the frontend written in Angular 2 and Typescript. This experiment lasted a week and failed. To meet the 2nd iteration deadline we had to go back to the less complex Spring/Thymeleaf approach.
 
