@@ -16,6 +16,8 @@
 
 [Test user credentials](Test-credentials)
 
+[Project summary](Project-Summary)
+
 ## Peer review
 [Peer review](https://github.com/pardiralli-dev/pardiralli/wiki/Peer-review) for this project
 
