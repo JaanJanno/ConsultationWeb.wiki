@@ -49,4 +49,7 @@ The original plan was for Jaan to be the team lead. As time went on, Tõnis took
 The original architecture of the application was a simple Spring application with Thymeleaf. At the insistence of Salman we decided to go with a REST server with the frontend written in Angular 2 and Typescript. This experiment lasted a week and failed. To meet the 2nd iteration deadline we had to go back to the less complex Spring/Thymeleaf approach.
 
 ##  Customer's opinion present about what are his/her plans with the project after the course finishes
+
+Currently, the customer and his co-workers are using the application, but not yet with actual students as far as we know.
+
 The costumer has hinted that the application could be developed further. We'll see if that actually happens.
