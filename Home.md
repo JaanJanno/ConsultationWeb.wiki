@@ -16,6 +16,8 @@
 
 [Test user credentials](Test-credentials)
 
+[Manual functional verification](Use-case-verification-walkthrough)
+
 [Project summary](Project-Summary)
 
 ## Peer review
